@@ -5,7 +5,9 @@
 ---
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,php,python,java,react,laravel,fastapi,spring,postgres,neo4j,docker,git,github" />
+  <img src="https://skillicons.dev/icons?i=js,ts,php,python,java,react,laravel,fastapi,spring,postgres" />
+  <img src="https://cdn.simpleicons.org/neo4j/4581C3" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=docker,git,github" />
 </p>
 
 <br>
