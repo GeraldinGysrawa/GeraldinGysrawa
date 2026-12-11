@@ -1,50 +1,34 @@
-# Hi there 👋, I'm Geraldin Gysrawa
+# Geraldin Gysrawa
 
-Welcome to my GitHub profile!  
-I'm passionate about **UI/UX design** and **front-end development**, and I love building interactive, user-friendly digital experiences.
-
----
-
-## 🚀 About Me
-
-- 💻 **Languages & Frameworks:**  
-  - JavaScript (Front-end & some back-end)
-  - Python
-  - Laravel (PHP)
-  - Kotlin (Android/mobile)
-- 🛠️ **Databases:**  
-  - PostgreSQL
-  - MySQL
-- 🐳 **DevOps:**  
-  - Docker
-- 🎨 **Interests:**  
-  - UI/UX Design
-  - Front-end development
-  - Mobile development
+### Software Developer | Full-Stack Engineer
 
 ---
 
-## 🌱 Currently Exploring
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,php,python,java,react,laravel,fastapi,spring,postgres,neo4j,docker,git,github" />
+</p>
 
-- Modern JavaScript frameworks (React, Vue, etc.)
-- Advanced UI/UX design principles
-- Responsive & accessible web design
-- Mobile-first development
+<br>
 
----
-
-## 📫 How to Reach Me
-
-- [Email](geraldingysrawa18@gmail.com)
-- [LinkedIn](https://www.linkedin.com/in/geraldin-gysrawa-9479361b4?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
+- 🎓 Informatics Engineering Graduate.
+- 💻 Building web applications, backend systems, and intelligent solutions.
+- 🧠 Exploring Knowledge Graphs, AI Integration, and Software Architecture.
+- 📬 Contact: [geraldingysrawa18@gmail.com](mailto:geraldingysrawa18@gmail.com)
 
 ---
 
-## 📂 Projects
+### Connect with me
 
-Check out some of my repositories and pinned projects below!
-
----
-
-Thanks for stopping by! Feel free to connect or check out my work 🚀
-
+<p>
+  <a href="https://www.linkedin.com/in/geraldin-gysrawa-9479361b4/">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="32" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/GeraldinGysrawa">
+    <img src="https://skillicons.dev/icons?i=github" width="32" />
+  </a>
+  &nbsp;
+  <a href="https://www.geraldin-portofolio.my.id/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=flat&logo=googlechrome&logoColor=white" />
+  </a>
+</p>
